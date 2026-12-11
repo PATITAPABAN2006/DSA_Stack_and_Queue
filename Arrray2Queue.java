@@ -46,6 +46,10 @@ public class Array2Queue{
     public boolean isEmpty(){
         return currsize==0;
     }
+    public int size()
+    {
+        return currsize;
+    }
     
     public static void main(String[] args){
         Array2Queue q=new Array2Queue(4);
@@ -57,6 +61,8 @@ public class Array2Queue{
         System.out.println(q.poll());
         System.out.println(q.poll());
         System.out.println(q.frontPeek());
+        System.out.println(q.size());
         q.offer(60);
+        System.out.print(q.size());
     }
 }
